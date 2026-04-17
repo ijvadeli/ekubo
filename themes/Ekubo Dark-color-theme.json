@@ -95,16 +95,25 @@
     "focusBorder": "#00D084",
     "errorForeground": "#FF5C8A",
 
-    "editorBracketHighlight.foreground1": "#00D084",
-    "editorBracketHighlight.foreground2": "#8BE9FD",
-
-    "editorBracketHighlight.unexpectedBracket.foreground": "#FF5555",
-
-    "editorBracketPairGuide.activeBackground1": "#00D08466",
-    "editorBracketPairGuide.activeBackground2": "#8BE9FD66",
-
-    "editorBracketPairGuide.background1": "#00D08422",
-    "editorBracketPairGuide.background2": "#8BE9FD22"
+    "editorBracketHighlight.foreground1": "#00d084",
+    "editorBracketHighlight.foreground2": "#8be9fd",
+    "editorBracketHighlight.foreground3": "#c792ea",
+    "editorBracketHighlight.foreground4": "#ff79c6",
+    "editorBracketHighlight.foreground5": "#f1fa8c",
+    "editorBracketHighlight.foreground6": "#ffb86c",
+    "editorBracketHighlight.unexpectedBracket.foreground": "#ff5555",
+    "editorBracketPairGuide.activeBackground1": "#00d084aa",
+    "editorBracketPairGuide.activeBackground2": "#8be9fdaa",
+    "editorBracketPairGuide.activeBackground3": "#c792eaaa",
+    "editorBracketPairGuide.activeBackground4": "#ff79c6aa",
+    "editorBracketPairGuide.activeBackground5": "#f1fa8caa",
+    "editorBracketPairGuide.activeBackground6": "#ffb86caa",
+    "editorBracketPairGuide.background1": "#00d08433",
+    "editorBracketPairGuide.background2": "#8be9fd33",
+    "editorBracketPairGuide.background3": "#c792ea33",
+    "editorBracketPairGuide.background4": "#ff79c633",
+    "editorBracketPairGuide.background5": "#f1fa8c33",
+    "editorBracketPairGuide.background6": "#ffb86c33"
   },
 
   "tokenColors": [
