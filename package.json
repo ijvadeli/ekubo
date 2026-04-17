@@ -1,0 +1,21 @@
+{
+  "name": "ekubo",
+  "displayName": "Ekubo",
+  "description": "A dark theme inspired by Ekubo from Mob Psycho 100",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ekubo Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Ekubo Dark-color-theme.json"
+      }
+    ]
+  }
+}

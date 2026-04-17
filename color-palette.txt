@@ -1,0 +1,12 @@
+/* CSS HEX */
+base1    : #1b382e;
+base2    : #082f0b;
+base3    : #43834a;
+turqouise: #5bb5a0;
+green    : #7ae093;
+yellowish: #cfd1bf;
+brownred : #b46161;
+tomato   : #d93257;
+blue     : #4892ad;
+brown    : #4e3d3a;
+text     : #E2F7FD;
